@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_drawer_start"
+            android:title="@string/nav_start" />
+        <item
+            android:id="@+id/nav_drawer_list"
+            android:title="@string/nav_list" />
+        <item
+            android:id="@+id/nav_drawer_stats"
+            android:title="@string/nav_stats" />
+    </group>
+    <group>
+        <item
+            android:id="@+id/nav_drawer_criteria"
+            android:title="@string/nav_criteria" />
+        <item
+            android:id="@+id/nav_drawer_calendar"
+            android:title="@string/nav_calendar" />
+        <item
+            android:id="@+id/nav_drawer_export"
+            android:title="@string/nav_export" />
+    </group>
+</menu>
